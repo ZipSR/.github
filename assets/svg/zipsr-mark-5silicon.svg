@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ZipSR 5-Silicon Mark">
+  <title>ZipSR — Five-Silicon Parity Mark</title>
+  <defs>
+    <clipPath id="zipsr-arms-clip">
+      <polygon points="8,8 56,8 56,15 43,28 36,21 39,18 8,18"/>
+      <polygon points="56,56 8,56 8,49 21,36 28,43 25,46 56,46"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#zipsr-arms-clip)">
+    <rect x="0" y="8"    width="64" height="9.6" fill="#f3fee7"/>
+    <rect x="0" y="17.6" width="64" height="9.6" fill="#e8be78"/>
+    <rect x="0" y="27.2" width="64" height="9.6" fill="#ce6300"/>
+    <rect x="0" y="36.8" width="64" height="9.6" fill="#9470ff"/>
+    <rect x="0" y="46.4" width="64" height="9.6" fill="#5fd6e6"/>
+  </g>
+  <path d="M 32.00 20.50 C 32.00 27.86 36.14 32.00 43.50 32.00 C 36.14 32.00 32.00 36.14 32.00 43.50 C 32.00 36.14 27.86 32.00 20.50 32.00 C 27.86 32.00 32.00 27.86 32.00 20.50 Z" fill="#f3fee7"/>
+</svg>

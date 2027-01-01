@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 64" role="img" aria-label="ZIPSR Modular Wordmark">
+  <title>ZIPSR — 5-Silicon Modular Block Wordmark</title>
+  <g>
+    <rect class="z-cell" data-row="0" x="12" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="21" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="30" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="39" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="48" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="1" x="39" y="19" width="8" height="8" rx="0.5" fill="#e8be78"/>
+    <path class="z-star" d="M 34.00 23.80 C 34.00 29.13 36.87 32.00 42.20 32.00 C 36.87 32.00 34.00 34.87 34.00 40.20 C 34.00 34.87 31.13 32.00 25.80 32.00 C 31.13 32.00 34.00 29.13 34.00 23.80 Z" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="3" x="21" y="37" width="8" height="8" rx="0.5" fill="#9470ff"/>
+    <rect class="z-cell" data-row="4" x="12" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="21" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="30" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="39" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="48" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="0" x="67" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="1" x="67" y="19" width="8" height="8" rx="0.5" fill="#e8be78"/>
+    <rect class="z-cell" data-row="2" x="67" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="3" x="67" y="37" width="8" height="8" rx="0.5" fill="#9470ff"/>
+    <rect class="z-cell" data-row="4" x="67" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="0" x="86" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="95" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="104" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="113" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="1" x="86" y="19" width="8" height="8" rx="0.5" fill="#e8be78"/>
+    <rect class="z-cell" data-row="1" x="113" y="19" width="8" height="8" rx="0.5" fill="#e8be78"/>
+    <rect class="z-cell" data-row="2" x="86" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="95" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="104" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="113" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="3" x="86" y="37" width="8" height="8" rx="0.5" fill="#9470ff"/>
+    <rect class="z-cell" data-row="4" x="86" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="0" x="132" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="141" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="150" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="159" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="1" x="132" y="19" width="8" height="8" rx="0.5" fill="#e8be78"/>
+    <rect class="z-cell" data-row="2" x="132" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="141" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="150" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="159" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="3" x="159" y="37" width="8" height="8" rx="0.5" fill="#9470ff"/>
+    <rect class="z-cell" data-row="4" x="132" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="141" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="150" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="159" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="0" x="178" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="187" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="196" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="0" x="205" y="10" width="8" height="8" rx="0.5" fill="#f3fee7"/>
+    <rect class="z-cell" data-row="1" x="178" y="19" width="8" height="8" rx="0.5" fill="#e8be78"/>
+    <rect class="z-cell" data-row="1" x="205" y="19" width="8" height="8" rx="0.5" fill="#e8be78"/>
+    <rect class="z-cell" data-row="2" x="178" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="187" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="2" x="196" y="28" width="8" height="8" rx="0.5" fill="#ce6300"/>
+    <rect class="z-cell" data-row="3" x="178" y="37" width="8" height="8" rx="0.5" fill="#9470ff"/>
+    <rect class="z-cell" data-row="3" x="205" y="37" width="8" height="8" rx="0.5" fill="#9470ff"/>
+    <rect class="z-cell" data-row="4" x="178" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+    <rect class="z-cell" data-row="4" x="205" y="46" width="8" height="8" rx="0.5" fill="#5fd6e6"/>
+  </g>
+</svg>

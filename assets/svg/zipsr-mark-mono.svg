@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor" role="img" aria-label="ZipSR">
+  <title>ZipSR — A Hesperel Open-Source Project</title>
+  <!-- Upper Arm (Ceil / Carry-Up) -->
+  <polygon points="8,8 56,8 56,15 43,28 36,21 39,18 8,18"/>
+  <!-- Lower Arm (Floor / Carry-Down) -->
+  <polygon points="56,56 8,56 8,49 21,36 28,43 25,46 56,46"/>
+  <!-- Hesperos Evening Star Pivot (Stochastic Rounding / Parent Hesperel DNA) -->
+  <path d="M 32.00 20.50 C 32.00 27.86 36.14 32.00 43.50 32.00 C 36.14 32.00 32.00 36.14 32.00 43.50 C 32.00 36.14 27.86 32.00 20.50 32.00 C 27.86 32.00 32.00 27.86 32.00 20.50 Z"/>
+</svg>

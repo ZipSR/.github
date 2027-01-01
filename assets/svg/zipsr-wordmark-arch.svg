@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 238 64" fill="currentColor" role="img" aria-label="ZIPSR">
+  <title>ZIPSR</title>
+  <!-- Z (Split-Z Hesperos Emblem integrated with exact symmetric clearance) -->
+  <g id="glyph-Z" transform="translate(12,0)">
+    <polygon points="3,8 44,8 44,16 31.5,28.5 25.5,22.5 32,16 0,16 0,11"/>
+    <polygon points="41,56 0,56 0,48 12.5,35.5 18.5,41.5 12,48 44,48 44,53"/>
+    <path d="M 22.00 22.80 L 24.25 29.75 L 31.20 32.00 L 24.25 34.25 L 22.00 41.20 L 19.75 34.25 L 12.80 32.00 L 19.75 29.75 Z"/>
+  </g>
+  <g id="glyph-I" transform="translate(70,0)">
+    <rect x="0" y="8" width="8" height="48"/>
+  </g>
+  <g id="glyph-P" transform="translate(92,0)">
+    <path d="M 0 8 H 30 L 34 12 V 32 L 30 36 H 8 V 56 H 0 Z M 8 16 V 28 H 26 V 16 Z" fill-rule="evenodd"/>
+  </g>
+  <g id="glyph-S" transform="translate(140,0)">
+    <path d="M 4 8 H 34 V 16 H 8 V 28 H 30 L 34 32 V 52 L 30 56 H 0 V 48 H 26 V 36 H 4 L 0 32 V 12 Z"/>
+  </g>
+  <g id="glyph-R" transform="translate(188,0)">
+    <path d="M 0 8 H 30 L 34 12 V 32 L 30 36 H 25.5 L 34.5 56 H 25.5 L 17.5 36 H 8 V 56 H 0 Z M 8 16 V 28 H 26 V 16 Z" fill-rule="evenodd"/>
+  </g>
+</svg>
