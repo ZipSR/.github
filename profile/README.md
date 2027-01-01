@@ -11,10 +11,6 @@
 </p>
 
 <p align="center">
-  <em>从属于 <a href="https://github.com/Hesperel">Hesperel</a> 的开源公益技术维护组织（Apache-2.0 Public Good）：跨五硅的无主低比特训练生态。</em>
-</p>
-
-<p align="center">
   <a href="https://zipsr.org">zipsr.org</a> ·
   <a href="https://zipsr.com">zipsr.com</a> ·
   <a href="https://arxiv.org/abs/2612.32866">arXiv:2612.32866</a> ·
