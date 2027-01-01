@@ -3,11 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="ZipSR Wordmark" src="../assets/svg/zipsr-wordmark-diamond-kenosis.svg" width="380" />
-</p>
-
-<p align="center">
-  <strong>Open, multi-silicon masterless low-bit training ecosystem — an open-source public-good technical organization maintained under <a href="https://github.com/Hesperel">Hesperel</a> (Apache-2.0).</strong>
+  <strong>Open, multi-silicon masterless low-bit training ecosystem — an Apache-2.0 public-good organization under <a href="https://github.com/Hesperel">Hesperel</a>.</strong>
 </p>
 
 <p align="center">
@@ -18,33 +14,20 @@
 
 ---
 
-## Governance & Mission
-
-**ZipSR** is formally organized under the **[Hesperel](https://github.com/Hesperel)** umbrella as an **Apache-2.0 Public Good** technical maintenance organization. It removes the `4.0 B/p` FP32 master-weight copy across dense 2D weights so full-parameter LLM, MoE, diffusion, and RL training can run natively across consumer GPUs, unified-memory laptops, and diverse datacenter accelerators.
-
-- **Website & Docs:** [`zipsr.org`](https://zipsr.org)
-- **Parent Organization:** [`github.com/Hesperel`](https://github.com/Hesperel) (`hesperel.com`)
+Removes the `4.0 B/p` FP32 master-weight copy across dense 2D weights so full-parameter training runs natively on consumer GPUs, unified-memory laptops, and diverse accelerators.
 
 ## Open-Source Repositories
 
-| Repository | Target Silicon / Stack | Status | License / Reference |
+| Repository | Target Silicon / Stack | Status | Reference |
 | :--- | :--- | :--- | :--- |
-| **`zipsr-adamw`** | PyTorch + Triton (`NVIDIA CUDA` · `AMD ROCm` · `Intel XPU`) | Published on PyPI | Apache-2.0 · [`arXiv:2612.32866`](https://arxiv.org/abs/2612.32866) |
-| **`zipsr-mlx`** | Apple Silicon (`Metal 3.1` + C++26 zero-CoW) | Published on PyPI | Apache-2.0 · companion package |
-| **`zipsr-silicon`** | Near-SRAM `0-DSP` RTL hard-IP | Open-source RTL | Apache-2.0 · companion package |
+| **`zipsr-adamw`** | PyTorch + Triton (`CUDA` · `ROCm` · `XPU`) | PyPI | `Apache-2.0` · [`arXiv:2612.32866`](https://arxiv.org/abs/2612.32866) |
+| **`zipsr-mlx`** | Apple Silicon (`Metal 3.1` + C++26) | PyPI | `Apache-2.0` |
+| **`zipsr-silicon`** | Near-SRAM `0-DSP` RTL hard-IP | Open-source | `Apache-2.0` |
 
-## Brand Assets (`7` SVG + `7` PNG)
+---
 
-| Slot | Path |
-| :--- | :--- |
-| Primary Org Avatar (`Kenosis`) | `assets/png/zipsr-avatar-kenosis-1024.png` (also `-512.png`) |
-| Alternate Avatars | `assets/png/zipsr-avatar-{5silicon-1024,mono-dark-1024,washi-light-1024}.png` |
-| Social / OpenGraph Banners | `assets/png/zipsr-social-og-{kenosis,5silicon}-1280x640.png` |
-| Vector Marks | `assets/svg/zipsr-mark-{5silicon,diamond-faceted,kenosis,mono}.svg` |
-| Vector Wordmarks | `assets/svg/zipsr-wordmark-{arch,diamond-kenosis,modular-5silicon}.svg` |
-
-## Contributing & Security
-
-- All commits require DCO sign-off (`git commit -s` / `Signed-off-by:`). See [`CONTRIBUTING.md`](../CONTRIBUTING.md).
-- Report security issues privately via GitHub Private Vulnerability Reporting. See [`SECURITY.md`](../SECURITY.md).
-- Community expectations are documented in [`CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md).
+<p align="center">
+  <a href="../CONTRIBUTING.md">Contributing (DCO)</a> ·
+  <a href="../SECURITY.md">Security</a> ·
+  <a href="../CODE_OF_CONDUCT.md">Code of Conduct</a>
+</p>
