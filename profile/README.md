@@ -13,7 +13,8 @@
 <p align="center">
   <a href="https://zipsr.org">zipsr.org</a> ·
   <a href="https://arxiv.org/abs/2612.32866">arXiv:2612.32866</a> ·
-  <a href="https://github.com/Hesperel">github.com/Hesperel</a>
+  <a href="https://github.com/Hesperel">github.com/Hesperel</a> ·
+  <a href="mailto:maintainers@zipsr.org">maintainers@zipsr.org</a>
 </p>
 
 ---
