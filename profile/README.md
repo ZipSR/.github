@@ -12,7 +12,6 @@
 
 <p align="center">
   <a href="https://zipsr.org">zipsr.org</a> ·
-  <a href="https://zipsr.com">zipsr.com</a> ·
   <a href="https://arxiv.org/abs/2612.32866">arXiv:2612.32866</a> ·
   <a href="https://github.com/Hesperel">github.com/Hesperel</a>
 </p>
@@ -23,9 +22,8 @@
 
 **ZipSR** is formally organized under the **[Hesperel](https://github.com/Hesperel)** umbrella as an **Apache-2.0 Public Good** technical maintenance organization. It removes the `4.0 B/p` FP32 master-weight copy across dense 2D weights so full-parameter LLM, MoE, diffusion, and RL training can run natively across consumer GPUs, unified-memory laptops, and diverse datacenter accelerators.
 
-- **Research & Specs:** [`zipsr.org`](https://zipsr.org)
-- **Engineering, Releases & Cloud Templates:** [`zipsr.com`](https://zipsr.com)
-- **Parent Organization:** [`github.com/Hesperel`](https://github.com/Hesperel) (`hesperel.org` · `hesperel.com`)
+- **Website & Docs:** [`zipsr.org`](https://zipsr.org)
+- **Parent Organization:** [`github.com/Hesperel`](https://github.com/Hesperel) (`hesperel.com`)
 
 ## Open-Source Repositories
 
