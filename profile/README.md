@@ -27,15 +27,13 @@
 - **Engineering, Releases & Cloud Templates:** [`zipsr.com`](https://zipsr.com)
 - **Parent Organization:** [`github.com/Hesperel`](https://github.com/Hesperel) (`hesperel.org` · `hesperel.com`)
 
-## Five-Silicon Repository Roadmap
+## Open-Source Repositories
 
 | Repository | Target Silicon / Stack | Status | License / Reference |
 | :--- | :--- | :--- | :--- |
 | **`zipsr-adamw`** | PyTorch + Triton (`NVIDIA CUDA` · `AMD ROCm` · `Intel XPU`) | Published on PyPI | Apache-2.0 · [`arXiv:2612.32866`](https://arxiv.org/abs/2612.32866) |
 | **`zipsr-mlx`** | Apple Silicon (`Metal 3.1` + C++26 zero-CoW) | Published on PyPI | Apache-2.0 · companion package |
 | **`zipsr-silicon`** | Near-SRAM `0-DSP` RTL hard-IP | Open-source RTL | Apache-2.0 · companion package |
-| **`zipsr-jax`** *(reserved)* | Google TPU (`JAX` / `Pallas`) | Planned / reserved | Apache-2.0 |
-| **Cloud 1-Click Templates** *(reserved)* | Reproducible multi-vendor GPU/XPU quickstart recipes | Planned / reserved | Apache-2.0 |
 
 ## Brand Assets (`7` SVG + `7` PNG)
 
