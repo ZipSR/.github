@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img alt="ZipSR Wordmark" src="../assets/svg/zipsr-wordmark-diamond-kenosis.svg" width="380" />
+</p>
+
+<p align="center">
   <strong>Open, multi-silicon masterless low-bit training ecosystem — an Apache-2.0 public-good organization under <a href="https://github.com/Hesperel">Hesperel</a>.</strong>
 </p>
 
